@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFE LOS HERMANOS - Café Puro de Altura</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">CAFE LOS HERMANOS</div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button class="login-btn" id="loginBtn">👤 Iniciar Sesión</button>
+                    <button class="cart-btn" id="cartBtn">
+                        🛒 Carrito <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Café Puro de Altura, Sabor que Inspira</h1>
+            <p class="hero-subtitle">Café 100% puro en grano. Selecciona tu peso favorito y recibe café fresco en tu puerta</p>
+            <a href="#productos" class="cta-btn">Comprar Ahora</a>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section class="productos" id="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Cafés</h2>
+            <p class="section-subtitle">Selecciona tu favorito y elige el peso perfecto para ti</p>
+            
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <div class="producto-img" style="background-image: url('https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=500')"></div>
+                    <div class="producto-info">
+                        <h3>Café Premium Altura</h3>
+                        <p class="producto-desc">Café en grano puro. Notas de chocolate, caramelo y frutos rojos. Tostado medio.</p>
+                        <div class="peso-selector">
+                            <label>Selecciona el peso:</label>
+                            <div class="peso-options">
+                                <button class="peso-btn active" data-peso="250" data-precio="8.99">250g</button>
+                                <button class="peso-btn" data-peso="500" data-precio="15.99">500g</button>
+                                <button class="peso-btn" data-peso="454" data-precio="14.50">1 lb</button>
+                            </div>
+                        </div>
+                        <div class="precio-container">
+                            <span class="precio">$8.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-producto="Café Premium Altura">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <div class="producto-img" style="background-image: url('https://images.unsplash.com/photo-1611564265120-6dbf0ec0c23c?w=500')"></div>
+                    <div class="producto-info">
+                        <h3>Café Orgánico Especial</h3>
+                        <p class="producto-desc">Café en grano 100% orgánico. Sabor suave con notas cítricas y florales. Tostado claro.</p>
+                        <div class="peso-selector">
+                            <label>Selecciona el peso:</label>
+                            <div class="peso-options">
+                                <button class="peso-btn active" data-peso="250" data-precio="9.99">250g</button>
+                                <button class="peso-btn" data-peso="500" data-precio="17.99">500g</button>
+                                <button class="peso-btn" data-peso="454" data-precio="16.50">1 lb</button>
+                            </div>
+                        </div>
+                        <div class="precio-container">
+                            <span class="precio">$9.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-producto="Café Orgánico Especial">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <div class="producto-img" style="background-image: url('https://images.unsplash.com/photo-1599639957043-f3aa5c986398?w=500')"></div>
+                    <div class="producto-info">
+                        <h3>Café Intenso Oscuro</h3>
+                        <p class="producto-desc">Café en grano puro. Cuerpo robusto con notas de cacao y nueces. Tostado oscuro.</p>
+                        <div class="peso-selector">
+                            <label>Selecciona el peso:</label>
+                            <div class="peso-options">
+                                <button class="peso-btn active" data-peso="250" data-precio="8.50">250g</button>
+                                <button class="peso-btn" data-peso="500" data-precio="15.50">500g</button>
+                                <button class="peso-btn" data-peso="454" data-precio="14.00">1 lb</button>
+                            </div>
+                        </div>
+                        <div class="precio-container">
+                            <span class="precio">$8.50</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-producto="Café Intenso Oscuro">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirnos -->
+    <section class="beneficios" id="nosotros">
+        <div class="container">
+            <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+            <div class="beneficios-grid">
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🌱</div>
+                    <h3>100% Natural</h3>
+                    <p>Café cultivado sin químicos, directo de las montañas</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🔥</div>
+                    <h3>Tostado Fresco</h3>
+                    <p>Tostamos cada semana para garantizar frescura</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🚚</div>
+                    <h3>Envío Rápido</h3>
+                    <p>Entrega en 24-48 horas a todo el país</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🔒</div>
+                    <h3>Pago Seguro</h3>
+                    <p>Transacciones protegidas y encriptadas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="cart-modal" id="loginModal">
+        <div class="cart-content" style="max-width: 400px;">
+            <div class="cart-header">
+                <h2>Iniciar Sesión</h2>
+                <button class="close-cart" id="closeLogin">&times;</button>
+            </div>
+            <div class="login-form-container">
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="loginEmail" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="loginPassword" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="checkout-btn">Iniciar Sesión</button>
+                    <p class="auth-switch">¿No tienes cuenta? <a href="#" id="showRegister">Regístrate aquí</a></p>
+                </form>
+                
+                <form id="registerForm" class="auth-form" style="display: none;">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" id="registerName" required placeholder="Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" id="registerEmail" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="registerPassword" required placeholder="••••••••">
+                    </div>
+                    <div class="form-group">
+                        <label>Confirmar Contraseña</label>
+                        <input type="password" id="registerPasswordConfirm" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="checkout-btn">Registrarse</button>
+                    <p class="auth-switch">¿Ya tienes cuenta? <a href="#" id="showLogin">Inicia sesión aquí</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carrito Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Tu Carrito</h2>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Proceder al Pago</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="cart-modal" id="checkoutModal">
+        <div class="cart-content checkout-content">
+            <div class="cart-header">
+                <h2>Finalizar Pedido</h2>
+                <button class="close-cart" id="closeCheckout">&times;</button>
+            </div>
+            <div class="checkout-body">
+                <!-- Resumen del Pedido -->
+                <div class="checkout-section">
+                    <h3>📦 Resumen del Pedido</h3>
+                    <div id="checkoutSummary" class="checkout-summary"></div>
+                    <div class="checkout-total">
+                        <span>Total a Pagar:</span>
+                        <span class="checkout-total-price">$0.00</span>
+                    </div>
+                </div>
+
+                <!-- Método de Pago -->
+                <div class="checkout-section payment-section">
+                    <h3>💳 Método de Pago</h3>
+                    <div class="payment-method-box">
+                        <div class="nequi-logo">
+                            <span class="nequi-icon">💜</span>
+                            <strong>Nequi</strong>
+                        </div>
+                        <div class="nequi-info">
+                            <p class="nequi-instructions">Realiza tu pago al número Nequi:</p>
+                            <div class="nequi-number">
+                                <span class="number-display">321 279 8668</span>
+                                <button class="copy-btn" onclick="copyNequiNumber()">📋 Copiar</button>
+                            </div>
+                            <p class="nequi-note">⚠️ Después de realizar el pago, adjunta el comprobante abajo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de Datos -->
+                <form id="checkoutForm" class="checkout-form">
+                    <div class="checkout-section">
+                        <h3>📋 Datos de Envío</h3>
+                        
+                        <div class="form-group">
+                            <label>Nombre Completo *</label>
+                            <input type="text" id="customerName" required placeholder="Juan Pérez">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Número de Contacto *</label>
+                            <input type="tel" id="customerPhone" required placeholder="320 123 4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Dirección de Envío *</label>
+                            <textarea id="customerAddress" required rows="3" placeholder="Calle 123 #45-67, Barrio, Ciudad"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Comprobante de Pago Nequi *</label>
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="paymentProof" accept="image/*" required>
+                                <label for="paymentProof" class="file-upload-label">
+                                    <span class="file-icon">📎</span>
+                                    <span class="file-text">Seleccionar imagen del comprobante</span>
+                                </label>
+                                <div id="filePreview" class="file-preview"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Notas Adicionales (Opcional)</label>
+                            <textarea id="orderNotes" rows="2" placeholder="Instrucciones especiales para la entrega..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="checkout-actions">
+                        <button type="button" class="btn-secondary" id="backToCart">← Volver al Carrito</button>
+                        <button type="submit" class="btn-primary">Confirmar Pedido 🚀</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CAFE LOS HERMANOS</h3>
+                    <p>Café puro de altura con pasión y tradición familiar</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 info@cafeloshermanos.com</p>
+                    <p>📱 320 936 6274</p>
+                    <p>📍 Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Información</h4>
+                    <a href="#">Políticas de Envío</a>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="admin.html" style="color: #ffeb3b;">🔐 Panel Admin</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CAFE LOS HERMANOS. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="success-icon">✅</div>
+            <h2>¡Pedido Recibido!</h2>
+            <p>Verificaremos tu pago por Nequi y te contactaremos pronto para confirmar tu pedido y coordinar la entrega.</p>
+            <p><strong>Número de Pedido: <span id="orderNumber"></span></strong></p>
+            <button class="checkout-btn" onclick="closeSuccessModal()">Entendido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

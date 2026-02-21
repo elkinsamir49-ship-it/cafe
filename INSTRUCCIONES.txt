@@ -1,0 +1,290 @@
+═══════════════════════════════════════════════════════════════
+    CAFE LOS HERMANOS - Sistema Completo de E-Commerce
+═══════════════════════════════════════════════════════════════
+
+📁 ARCHIVOS CREADOS:
+--------------------
+✅ index.html          - Tienda principal (página de clientes)
+✅ admin.html          - Panel de administración
+✅ styles.css          - Estilos de la tienda
+✅ admin-styles.css    - Estilos del panel admin
+✅ script.js           - Funcionalidad de la tienda
+✅ admin.js            - Funcionalidad del panel admin
+✅ README.md           - Documentación general
+✅ ADMIN-GUIDE.md      - Guía completa del administrador
+✅ INSTRUCCIONES.txt   - Este archivo
+
+═══════════════════════════════════════════════════════════════
+🚀 CÓMO EMPEZAR
+═══════════════════════════════════════════════════════════════
+
+PASO 1: Abrir la Tienda
+------------------------
+1. Abre el archivo "index.html" en tu navegador
+2. Verás la página principal de CAFE LOS HERMANOS
+3. Navega por los productos
+
+PASO 2: Probar como Cliente
+----------------------------
+1. Haz clic en "Iniciar Sesión"
+2. Regístrate con:
+   - Nombre: Tu nombre
+   - Email: tu@email.com
+   - Contraseña: la que quieras
+3. Selecciona un peso de café (250g, 500g o 1 lb)
+4. Agrega productos al carrito
+5. En el carrito, puedes:
+   - Aumentar cantidades con el botón +
+   - Disminuir cantidades con el botón -
+   - Eliminar productos
+6. Haz clic en "Proceder al Pago"
+7. Realiza el pago por Nequi al número: 321 279 8668
+8. Adjunta el comprobante de pago (imagen)
+9. Completa tus datos de envío
+10. Confirma el pedido
+
+PASO 3: Acceder al Panel Admin
+-------------------------------
+1. Abre el archivo "admin.html" en tu navegador
+   O haz clic en "🔐 Panel Admin" en el footer de la tienda
+2. Inicia sesión con:
+   Usuario: elkin
+   Contraseña: hermanosomos
+3. ¡Ya estás en el panel de administración!
+
+═══════════════════════════════════════════════════════════════
+👨‍💼 FUNCIONES DEL ADMINISTRADOR
+═══════════════════════════════════════════════════════════════
+
+📦 GESTIÓN DE PRODUCTOS
+-----------------------
+✓ Ver todos los productos
+✓ Agregar nuevos productos
+✓ Editar productos existentes
+✓ Eliminar productos
+✓ Cambiar precios
+✓ Actualizar descripciones e imágenes
+
+💰 HISTORIAL DE VENTAS
+----------------------
+✓ Ver todas las ventas realizadas
+✓ Información de clientes
+✓ Productos vendidos
+✓ Total de cada venta
+✓ Fecha de compra
+✓ Total acumulado de ventas
+
+👥 USUARIOS REGISTRADOS
+-----------------------
+✓ Lista completa de usuarios
+✓ Nombre y email
+✓ Fecha de registro
+✓ Eliminar usuarios
+
+📈 ESTADÍSTICAS
+---------------
+✓ Total de productos activos
+✓ Total de usuarios registrados
+✓ Ventas totales en dinero
+✓ Número de pedidos
+✓ Productos más vendidos (Top 5)
+
+═══════════════════════════════════════════════════════════════
+🎨 PERSONALIZACIÓN
+═══════════════════════════════════════════════════════════════
+
+CAMBIAR COLORES
+---------------
+Edita el archivo "styles.css" en las líneas 9-15:
+--color-primary: #3e2723;    (marrón café)
+--color-secondary: #8d6e63;  (marrón claro)
+--color-accent: #d7ccc8;     (beige)
+
+AGREGAR PRODUCTOS
+-----------------
+1. Accede al panel admin (admin.html)
+2. Haz clic en "+ Agregar Producto"
+3. Completa el formulario
+4. Los productos aparecen automáticamente en la tienda
+
+CAMBIAR IMÁGENES
+----------------
+Usa URLs de imágenes de Unsplash o sube tus propias imágenes:
+Ejemplo: https://images.unsplash.com/photo-XXXXXX?w=500
+
+MODIFICAR TEXTOS
+----------------
+Edita "index.html" para cambiar:
+- Título principal
+- Descripciones
+- Información de contacto
+- Redes sociales
+
+═══════════════════════════════════════════════════════════════
+💳 MÉTODO DE PAGO
+═══════════════════════════════════════════════════════════════
+
+ÚNICO MÉTODO DISPONIBLE: NEQUI
+
+Número Nequi: 321 279 8668
+
+PROCESO DE PAGO:
+1. Agrega productos al carrito
+2. Procede al pago
+3. Realiza la transferencia por Nequi al número indicado
+4. Toma captura del comprobante
+5. Adjunta la imagen en el formulario
+6. Completa tus datos de envío
+7. Confirma el pedido
+
+IMPORTANTE:
+- El pedido se verifica manualmente
+- Recibirás confirmación por email o teléfono
+- No se aceptan otros métodos de pago
+
+═══════════════════════════════════════════════════════════════
+🛒 CARRITO DE COMPRAS
+═══════════════════════════════════════════════════════════════
+
+FUNCIONALIDADES:
+✓ Agregar productos con peso seleccionado
+✓ Aumentar/disminuir cantidades
+✓ Eliminar productos
+✓ Ver subtotales por producto
+✓ Calcular total automáticamente
+✓ Persistencia (se guarda aunque recargues)
+
+CÓMO USAR:
+1. Selecciona peso del producto
+2. Haz clic en "Agregar al Carrito"
+3. Abre el carrito (botón superior derecho)
+4. Ajusta cantidades con + y -
+5. Elimina productos con el botón 🗑️
+6. Procede al pago cuando estés listo
+
+═══════════════════════════════════════════════════════════════
+📱 INFORMACIÓN DE CONTACTO
+═══════════════════════════════════════════════════════════════
+
+Teléfono: 320 936 6274
+Nequi: 321 279 8668
+Email: info@cafeloshermanos.com
+Ubicación: Colombia
+
+Para cambiar esta información, edita el footer en "index.html"
+
+═══════════════════════════════════════════════════════════════
+🔒 CREDENCIALES DE ACCESO
+═══════════════════════════════════════════════════════════════
+
+PANEL DE ADMINISTRACIÓN:
+Usuario: elkin
+Contraseña: hermanosomos
+
+⚠️ IMPORTANTE: En producción, cambia estas credenciales
+y usa un sistema de autenticación seguro con backend.
+
+═══════════════════════════════════════════════════════════════
+💾 ALMACENAMIENTO DE DATOS
+═══════════════════════════════════════════════════════════════
+
+Actualmente los datos se guardan en localStorage del navegador:
+- Productos
+- Usuarios registrados
+- Ventas
+- Sesión de usuario
+
+Para producción, debes migrar a una base de datos real:
+- MongoDB
+- PostgreSQL
+- MySQL
+
+═══════════════════════════════════════════════════════════════
+🌐 PUBLICAR EN INTERNET
+═══════════════════════════════════════════════════════════════
+
+OPCIÓN 1: Netlify (Gratis)
+---------------------------
+1. Crea cuenta en netlify.com
+2. Arrastra la carpeta del proyecto
+3. ¡Listo! Tu sitio está en línea
+
+OPCIÓN 2: Vercel (Gratis)
+--------------------------
+1. Crea cuenta en vercel.com
+2. Importa el proyecto
+3. Deploy automático
+
+OPCIÓN 3: GitHub Pages (Gratis)
+--------------------------------
+1. Sube el proyecto a GitHub
+2. Activa GitHub Pages en Settings
+3. Tu sitio estará en username.github.io/proyecto
+
+═══════════════════════════════════════════════════════════════
+🔧 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════
+
+PROBLEMA: Los productos no aparecen
+SOLUCIÓN: Recarga la página (F5)
+
+PROBLEMA: No puedo iniciar sesión como admin
+SOLUCIÓN: Verifica usuario "elkin" y contraseña "hermanosomos"
+
+PROBLEMA: Las ventas no se registran
+SOLUCIÓN: El cliente debe estar logueado para comprar
+
+PROBLEMA: Los cambios no se guardan
+SOLUCIÓN: Haz clic en "Guardar" antes de cerrar el modal
+
+═══════════════════════════════════════════════════════════════
+📚 DOCUMENTACIÓN ADICIONAL
+═══════════════════════════════════════════════════════════════
+
+README.md        - Documentación técnica completa
+ADMIN-GUIDE.md   - Guía detallada del panel de administración
+
+═══════════════════════════════════════════════════════════════
+✨ CARACTERÍSTICAS PRINCIPALES
+═══════════════════════════════════════════════════════════════
+
+✅ Diseño moderno y elegante
+✅ 100% responsive (móvil, tablet, desktop)
+✅ Sistema de login y registro
+✅ Carrito de compras completo con cantidades
+✅ Persistencia del carrito (localStorage)
+✅ Selector de peso dinámico (250g, 500g, 1 lb)
+✅ Precios que cambian automáticamente
+✅ Pago exclusivo por Nequi (321 279 8668)
+✅ Sistema de comprobante de pago
+✅ Formulario de datos de envío
+✅ Panel de administración completo
+✅ Gestión de productos (CRUD completo)
+✅ Gestión de pedidos con estados
+✅ Historial de ventas
+✅ Gestión de usuarios
+✅ Estadísticas y métricas
+✅ Animaciones suaves
+✅ Notificaciones elegantes
+
+═══════════════════════════════════════════════════════════════
+🎯 PRÓXIMOS PASOS RECOMENDADOS
+═══════════════════════════════════════════════════════════════
+
+1. Personaliza los colores y textos
+2. Agrega tus propias imágenes de café
+3. Configura los precios reales
+4. Prueba el flujo completo de compra
+5. Integra un sistema de pagos (Stripe/PayPal)
+6. Conecta con un backend real
+7. Agrega una base de datos
+8. Implementa envío de emails
+9. Publica en internet
+
+═══════════════════════════════════════════════════════════════
+
+¡Todo está listo para empezar a vender café! ☕
+
+CAFE LOS HERMANOS - Sistema de E-Commerce v1.0
+
+═══════════════════════════════════════════════════════════════
